@@ -381,8 +381,9 @@ if ($is_active) {
 }
 
 
-.cwp-pg-tabs {
+.cwp-mod-tabs {
     display: flex !important;
+    flex-wrap: wrap !important;
     list-style: none !important;
     padding: 0 !important;
     margin: 0 0 20px 0 !important;
@@ -390,11 +391,14 @@ if ($is_active) {
     visibility: visible !important;
     opacity: 1 !important;
 }
-.cwp-pg-tabs li {
+.cwp-mod-tabs > li {
     margin-right: 8px !important;
+    margin-bottom: 0 !important;
     display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
-.cwp-pg-tabs li a {
+.cwp-mod-tabs > li > a {
     display: flex !important;
     align-items: center !important;
     gap: 6px !important;
@@ -405,26 +409,36 @@ if ($is_active) {
     font-size: 13px !important;
     line-height: 1.4 !important;
     cursor: pointer !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
-.cwp-pg-tabs li a.active-tab,
-.cwp-pg-tabs li a.active-tab:hover,
-.cwp-pg-tabs li a.active-tab:focus {
+.cwp-mod-tabs > li > a.active,
+.cwp-mod-tabs > li > a.active:hover,
+.cwp-mod-tabs > li > a.active:focus {
     background: #2f80ed !important;
+    background-color: #2f80ed !important;
     color: #ffffff !important;
-    border: none !important;
+    border: 1px solid #2f80ed !important;
+    border-bottom: none !important;
 }
-.cwp-pg-tabs li a.active-tab i,
-.cwp-pg-tabs li a.active-tab span {
+.cwp-mod-tabs > li > a.active i,
+.cwp-mod-tabs > li > a.active span {
     color: #ffffff !important;
 }
-.cwp-pg-tabs li a.inactive-tab {
+.cwp-mod-tabs > li > a.inactive {
     background: #f8f9fa !important;
+    background-color: #f8f9fa !important;
     color: #333333 !important;
     border: 1px solid #ddd !important;
     border-bottom: none !important;
 }
-.cwp-pg-tabs li a.inactive-tab:hover {
+.cwp-mod-tabs > li > a.inactive i,
+.cwp-mod-tabs > li > a.inactive span {
+    color: #333333 !important;
+}
+.cwp-mod-tabs > li > a.inactive:hover {
     background: #e9ecef !important;
+    background-color: #e9ecef !important;
     color: #000000 !important;
 }
 
@@ -481,24 +495,24 @@ if ($is_active) {
 </div>
 <?php endif; ?>
 
-<ul class="cwp-pg-tabs nav nav-tabs">
+<ul class="cwp-mod-tabs">
     <li>
-        <a href="index.php?module=postgresql-pgadmin&tab=overview" class="<?php echo ($tab==='overview') ? 'active-tab' : 'inactive-tab'; ?>">
+        <a href="index.php?module=postgresql-pgadmin&tab=overview" class="<?php echo ($tab==='overview') ? 'active' : 'inactive'; ?>">
             <i class="icon16 icomoon-icon-dashboard"></i> <span>Overview</span>
         </a>
     </li>
     <li>
-        <a href="index.php?module=postgresql-pgadmin&tab=databases" class="<?php echo ($tab==='databases') ? 'active-tab' : 'inactive-tab'; ?>">
+        <a href="index.php?module=postgresql-pgadmin&tab=databases" class="<?php echo ($tab==='databases') ? 'active' : 'inactive'; ?>">
             <i class="icon16 icomoon-icon-database"></i> <span>Databases (<?php echo count($databases); ?>)</span>
         </a>
     </li>
     <li>
-        <a href="index.php?module=postgresql-pgadmin&tab=users" class="<?php echo ($tab==='users') ? 'active-tab' : 'inactive-tab'; ?>">
+        <a href="index.php?module=postgresql-pgadmin&tab=users" class="<?php echo ($tab==='users') ? 'active' : 'inactive'; ?>">
             <i class="icon16 icomoon-icon-users"></i> <span>Users (<?php echo count($users); ?>)</span>
         </a>
     </li>
     <li>
-        <a href="index.php?module=postgresql-pgadmin&tab=config" class="<?php echo ($tab==='config') ? 'active-tab' : 'inactive-tab'; ?>">
+        <a href="index.php?module=postgresql-pgadmin&tab=config" class="<?php echo ($tab==='config') ? 'active' : 'inactive'; ?>">
             <i class="icon16 icomoon-icon-cogs"></i> <span>Settings</span>
         </a>
     </li>
