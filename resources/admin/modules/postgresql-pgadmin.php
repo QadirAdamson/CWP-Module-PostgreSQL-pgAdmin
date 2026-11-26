@@ -406,12 +406,15 @@ if ($is_active) {
     line-height: 1.4 !important;
     cursor: pointer !important;
 }
-.cwp-pg-tabs li a.active-tab {
+.cwp-pg-tabs li a.active-tab,
+.cwp-pg-tabs li a.active-tab:hover,
+.cwp-pg-tabs li a.active-tab:focus {
     background: #2f80ed !important;
     color: #ffffff !important;
     border: none !important;
 }
-.cwp-pg-tabs li a.active-tab i, .cwp-pg-tabs li a.active-tab span {
+.cwp-pg-tabs li a.active-tab i,
+.cwp-pg-tabs li a.active-tab span {
     color: #ffffff !important;
 }
 .cwp-pg-tabs li a.inactive-tab {

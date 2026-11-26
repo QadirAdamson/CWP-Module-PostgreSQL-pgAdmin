@@ -5,7 +5,6 @@ $(document).ready(function() {
 
     var pgSubItem = '<li id="mn-pgmanager-sub">'
         + '<a href="index.php?module=postgresql-pgadmin" style="font-weight:bold; color:#336791;">'
-        + '<span class="icon16 icomoon-icon-database" style="color: #336791 !important; margin-right: 5px;"></span>'
         + '<span class="txt">PostgreSQL / pgAdmin</span>'
         + '</a>'
         + '</li>';
